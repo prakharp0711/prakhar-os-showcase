@@ -1,6 +1,6 @@
 # PrakharOS
 
-**Local-first personal AI command center for Windows 11 (8 GB RAM) & Android Termux**
+**Local-first personal AI command center for PC & Android Termux**
 
 > **Public showcase repository** — This repository is published strictly as a portfolio showcase. The core application source code (`backend/`, `frontend/src/`, scripts, and database files) is kept in a **private repository** and is **not** included here. Only documentation, license, and screenshot placeholders are published.
 
